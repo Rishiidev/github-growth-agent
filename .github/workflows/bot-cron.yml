@@ -1,0 +1,45 @@
+name: Run GitHub Growth Agent
+
+on:
+  # Uncomment the lines below to run this automatically every day at midnight!
+  # schedule:
+  #   - cron: '0 0 * * *'
+  
+  # Allow manual triggers from the Actions tab
+  workflow_dispatch:
+    inputs:
+      topic:
+        description: 'Target GitHub topic (e.g., mcp)'
+        required: true
+        default: 'mcp'
+      module:
+        description: 'Which module to run (1=CI, 2=IssueTemplates, 3=ClaudeMetadata)'
+        required: true
+        default: '1'
+      promo:
+        description: 'Your repository URL to promote'
+        required: true
+        default: 'https://github.com/Rishiidev'
+
+jobs:
+  run-agent:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Configure GitHub CLI Auth
+        run: |
+          echo "\${{ secrets.PAT_TOKEN }}" | gh auth login --with-token
+          git config --global user.name "GitHub Growth Agent"
+          git config --global user.email "agent@users.noreply.github.com"
+
+      - name: Run Engine (Dry Run by Default for Safety)
+        run: |
+          # Replace --dry-run with nothing to make it live!
+          node index.mjs --dry-run
