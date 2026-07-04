@@ -1,0 +1,19 @@
+{
+  "name": "github-growth-agent",
+  "owner": {
+    "name": "Rishiidev",
+    "url": "https://github.com/Rishiidev"
+  },
+  "metadata": {
+    "description": "The God Mode PR Engine. Automate GitHub trending and distribution in one command.",
+    "version": "1.0.0",
+    "repository": "https://github.com/Rishiidev/github-growth-agent"
+  },
+  "plugins": [
+    {
+      "name": "github-growth-agent",
+      "description": "Cuts GitHub marketing from 20 hours to 4 minutes by automating the PR distribution pipeline. Triggers: github-growth-agent. Supported on Claude Code.",
+      "source": "./"
+    }
+  ]
+}

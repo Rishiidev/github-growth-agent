@@ -1,0 +1,10 @@
+{
+  "name": "github-growth-agent",
+  "description": "The God Mode PR Engine. Automate GitHub trending and distribution in one command.",
+  "version": "1.0.0",
+  "author": { "name": "Rishiidev" },
+  "homepage": "https://Rishiidev.github.io/github-growth-agent",
+  "repository": "https://github.com/Rishiidev/github-growth-agent",
+  "license": "MIT",
+  "skills": "./skills"
+}

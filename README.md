@@ -1,5 +1,7 @@
 # GitHub Growth Agent 📈
 
+![Social Preview](assets/social-preview.svg)
+
 **The God Mode Outbound PR Engine.**
 Automatically discover target repositories in your niche, generate valuable configuration files for them (CI/CD, Issue Templates, or AI Metadata), and submit Pull Requests linking back to your project. Earn high-reputation stars by providing genuine value to the open-source community.
 
